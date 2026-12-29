@@ -5,7 +5,7 @@
 Пересмотреть на свежую голову, вставить реальные данные если placeholder-ы не подходят.
 
 - [ ] `lib/profile.ts` email `griniuktatiana@gmail.com` - заменить если у неё другой
-- [ ] `lib/profile.ts` phone `+48 577 750 803` - оставить или поменять на её личный
+- [ ] `lib/profile.ts` phone `+48 793 539 036` - оставить или поменять на её личный
 - [ ] `lib/profile.ts` linkedin URL - поставить реальный если есть, иначе удалить пункт из `app/page.tsx` contacts
 - [ ] `lib/profile.ts` github URL - поставить её реальный handle
 - [ ] В `app/page.tsx` contacts list поправить `linkedin.com/in/tatiana-griniuk` и `github.com/tatiana-griniuk` на реальные
