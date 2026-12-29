@@ -16,10 +16,10 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Tatiana Griniuk - QA Automation Engineer | Magento 2 & E-commerce',
+    default: 'Tatiana Griniuk - Senior QA Automation Engineer | Playwright, API, AI-powered QA',
     template: '%s | Tatiana Griniuk',
   },
-  description: 'QA Automation Engineer in Wroclaw, Poland. Manual and automated testing of web and e-commerce applications, Magento 2 specialist, remote, B2B.',
+  description: 'Senior QA Automation Engineer in Wroclaw, Poland. Manual and automated testing with Playwright, Pytest, API testing, AI-augmented QA. Remote, B2B.',
 }
 
 export default function RootLayout({

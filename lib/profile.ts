@@ -1,5 +1,5 @@
 export const name = 'Tatiana Griniuk'
-export const role = 'QA Automation Engineer | Magento 2 & E-commerce Specialist'
+export const role = 'Senior QA Automation Engineer | Playwright, API Testing, AI-powered QA'
 export const email = 'griniuktatiana@gmail.com'
 export const phone = '+48 577 750 803'
 export const phoneHref = 'tel:+48577750803'

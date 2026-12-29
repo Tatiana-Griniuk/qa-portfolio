@@ -6,8 +6,8 @@ import ContactForm from '@/components/ContactForm'
 import { CtaButtons, cvs } from '@/components/CtaBlock'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Tatiana Griniuk - QA Automation Engineer | Magento 2 & E-commerce' },
-  description: 'Tatiana Griniuk, QA Automation Engineer with Magento 2 and e-commerce specialization. Manual and automated testing of web applications for US-based and international teams.',
+  title: { absolute: 'Tatiana Griniuk - Senior QA Automation Engineer | Playwright, API, AI-powered QA' },
+  description: 'Tatiana Griniuk, Senior QA Automation Engineer. Playwright, Pytest, API testing, AI-augmented QA. Manual and automated testing of web applications for US-based and international teams.',
 }
 
 const areas = [
@@ -26,8 +26,9 @@ const areas = [
 ]
 
 const facts = [
-  ['Experience', '7+ years in IT, QA for web and e-commerce applications'],
-  ['Specialization', 'Magento 2, WooCommerce, Shopify. Checkout flows, multi-store, Stripe'],
+  ['Experience', '7+ years in IT, QA automation for web applications'],
+  ['Focus', 'Playwright + Pytest, API testing (Postman, REST, GraphQL), AI-augmented QA'],
+  ['Also work with', 'WooCommerce, Shopify, Magento 2, WordPress, Stripe'],
   ['Location', 'Wroclaw, Poland, working remotely'],
   ['Contract', 'B2B, VAT invoice'],
   ['Languages', 'English and Polish working, Russian native'],
@@ -46,13 +47,13 @@ export default function Home() {
     <div className="mx-auto max-w-5xl px-4 sm:px-6">
       <section className="max-w-3xl pt-16 sm:pt-24">
         <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">{name}</h1>
-        <TypedRole text="QA Automation Engineer, Magento 2 & e-commerce specialist" />
+        <TypedRole text="Senior QA Automation Engineer, Playwright + API + AI-powered QA" />
         <div className="mt-6 space-y-3 text-dark-300 leading-relaxed">
           <p>
-            7+ years in IT. I test web applications and e-commerce platforms for US-based and international teams, by hand and with automated suites.
+            7+ years in IT. I test web applications for US-based and international teams, by hand and with automated suites.
           </p>
           <p>
-            One of my stronger niches is Magento 2 - complex multi-store setups, custom checkout flows, product grid validation at scale. I also work with WooCommerce and Shopify, and use Claude and ChatGPT to draft test cases faster while reviewing every one against the real app.
+            My current focus is Playwright + Pytest for cross-browser automation, Postman + Pytest for REST and GraphQL API testing, and AI-augmented QA using Claude and ChatGPT for test case generation and auto-healing locators. I also have strong e-commerce experience across WooCommerce, Shopify, Magento 2, WordPress, including Stripe checkout flows.
           </p>
           <p>Based in Wroclaw, Poland. Remote, B2B.</p>
         </div>
